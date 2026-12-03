@@ -1,4 +1,4 @@
-# Lab 7 · Detección de casi-duplicados con SimHash y LSH
+Detección de casi-duplicados con SimHash y LSH
 
 Notebook: `07duplicate_detection.ipynb`
 Autores: Maria Caldart y Daniel Lagos
